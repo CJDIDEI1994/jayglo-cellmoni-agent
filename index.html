@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAYGLO CELLMONI AGENT</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background-color: red;
+            padding: 15px;
+        }
+        header img {
+            height: 80px;
+        }
+        h1 {
+            color: white;
+        }
+        form {
+            background-color: white;
+            padding: 20px;
+            margin: 30px auto;
+            width: 300px;
+            border: 2px solid red;
+            border-radius: 10px;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+            color: red;
+        }
+        input[type="text"], input[type="password"] {
+            width: 95%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid red;
+            border-radius: 5px;
+        }
+        button {
+            background-color: red;
+            color: white;
+            padding: 10px;
+            margin-top: 15px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            width: 100%;
+        }
+        button:hover {
+            background-color: darkred;
+        }
+        a {
+            color: red;
+            text-decoration: none;
+        }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="image/cellmoni-logo.png" alt="CellMoni Logo">
+        <h1>JAYGLO CELLMONI AGENT</h1>
+    </header>
+
+    <form action="/login" method="POST">
+        <label for="phone">8-digit CellMoni Number:</label>
+        <input type="text" id="phone" name="phone" maxlength="8" placeholder="Enter 8-digit number" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter password" required>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <p>Not registered? <a href="register.html">Register here</a></p>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/67571634839" target="_blank" rel="noopener noreferrer" title="Contact Customer Service on WhatsApp">
+            <img src="image/whatsapp-logo.png" alt="WhatsApp Contact" style="width:50px; height:50px;" />
+        </a>
+    </div>
+
+</body>
+</html>

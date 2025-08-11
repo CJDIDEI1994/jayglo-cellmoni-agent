@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jayglo Cellmoni Wallet - Deposit</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <img src="image/cellmoni-logo.png" alt="CellMoni Logo" class="logo-image" />
+    <h1>JAYGLO CELLMONI AGENT</h1>
+  </header>
+
+  <div class="container">
+    <h2>Deposit</h2>
+    <form action="/deposit" method="POST" enctype="multipart/form-data">
+      <label>8-digit CellMoni Number:</label><br />
+      <input
+        type="text"
+        name="cellmoniNumber"
+        pattern="\d{8}"
+        placeholder="Enter your 8-digit CellMoni number"
+        required
+      /><br />
+
+      <label>Upload Proof of Payment:</label><br />
+      <input type="file" name="depositProof" accept="image/*" required /><br />
+
+      <button type="submit">Submit Deposit</button>
+    </form>
+    <p><a href="dashboard.html" style="color:#b22222;">Back to Dashboard</a></p>
+  </div>
+</body>
+</html>

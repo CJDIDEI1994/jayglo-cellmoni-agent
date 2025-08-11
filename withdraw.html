@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jayglo Cellmoni Wallet - Withdraw</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <img src="image/cellmoni-logo.png" alt="CellMoni Logo" class="logo-image" />
+    <h1>JAYGLO CELLMONI AGENT</h1>
+  </header>
+
+  <div class="container">
+    <h2>Withdraw</h2>
+    <form action="/withdraw" method="POST" enctype="multipart/form-data">
+      <label>Amount (Kina):</label><br />
+      <input
+        type="number"
+        name="amount"
+        min="100"
+        placeholder="Enter amount to withdraw (min K100)"
+        required
+      /><br />
+
+      <label>Bank or BSP Account Number:</label><br />
+      <input
+        type="text"
+        name="bankAccount"
+        placeholder="Enter your bank account number"
+        required
+      /><br />
+
+      <label>Upload Proof of Payment:</label><br />
+      <input type="file" name="withdrawProof" accept="image/*" required /><br />
+
+      <button type="submit">Submit Withdrawal</button>
+    </form>
+    <p><a href="dashboard.html" style="color:#b22222;">Back to Dashboard</a></p>
+  </div>
+</body>
+</html>

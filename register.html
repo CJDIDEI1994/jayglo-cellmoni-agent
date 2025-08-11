@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jayglo Cellmoni Wallet - Register</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <img src="image/cellmoni-logo.png" alt="CellMoni Logo" class="logo-image" />
+    <h1>JAYGLO CELLMONI AGENT</h1>
+  </header>
+
+  <div class="container">
+    <h2>Register</h2>
+    <form action="/register" method="POST">
+      <label>Full Name:</label><br />
+      <input type="text" name="name" placeholder="Enter your full name" required /><br />
+
+      <label>8-digit CellMoni Number:</label><br />
+      <input
+        type="text"
+        name="phone"
+        pattern="\d{8}"
+        placeholder="Enter 8-digit number"
+        required
+      /><br />
+
+      <label>Password:</label><br />
+      <input type="password" name="password" placeholder="Enter password" required /><br />
+
+      <button type="submit">Register</button>
+    </form>
+    <p>
+      Already registered?
+      <a href="index.html" style="color: #b22222; text-decoration: underline;">
+        Login here
+      </a>
+    </p>
+  </div>
+</body>
+</html>

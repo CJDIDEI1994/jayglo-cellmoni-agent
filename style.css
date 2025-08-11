@@ -1,0 +1,103 @@
+/* General body and page styles */
+body {
+  background-color: #b22222; /* dark red background */
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header with logo and site name */
+.site-header {
+  background-color: #8b0000; /* darker red for header */
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-weight: bold;
+  font-size: 2em;
+  letter-spacing: 4px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-image {
+  max-width: 120px;
+  height: auto;
+}
+
+/* Container for forms and content */
+.container {
+  max-width: 400px;
+  margin: 30px auto;
+  background-color: white;
+  color: #b22222;
+  padding: 30px 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #800000;
+}
+
+/* Headings inside container */
+.container h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #b22222;
+}
+
+/* Form elements */
+form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="password"],
+form input[type="number"],
+form input[type="file"] {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 2px solid #b22222;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-size: 1em;
+}
+
+/* Buttons */
+button {
+  background-color: #b22222;
+  color: white;
+  font-weight: bold;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1em;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #800000;
+}
+
+/* Links */
+a {
+  color: #b22222;
+}
+
+a:hover {
+  color: #800000;
+}
+
+/* Paragraph text with links */
+p {
+  text-align: center;
+  margin-top: 15px;
+}
